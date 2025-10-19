@@ -1,0 +1,28 @@
+@startuml name isp_solution.puml
+!theme blueprint
+
+interface Door {
+    + lock()
+    + unlock()
+    + open()
+    + close()
+}
+
+interface TimedDoorInterface {
+    + timeOutCallback()
+}
+
+interface SensingDoorInterface {
+    + proximityCallback()
+}
+
+Door <|-- TimedDoorInterface
+Door <|-- SensingDoorInterface
+
+class TimedDoor
+TimedDoorInterface <|.. TimedDoor
+
+class SensingDoor
+SensingDoorInterface <|.. SensingDoor
+
+@enduml
