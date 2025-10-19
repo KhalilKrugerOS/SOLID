@@ -1,0 +1,21 @@
+@startuml name new_approach
+!theme blueprint
+
+interface EncodingModuleInterface {
+    +encodeWithFiles()
+    +encodeBasedOnNetworkAndDatabase()
+}
+
+class EncodingModule implements EncodingModuleInterface {
+    +encodeWithFiles()
+    +encodeBasedOnNetworkAndDatabase()
+}
+
+class EncodingModuleClient {
+    -encodingModule: EncodingModuleInterface
+    +main()
+}
+
+EncodingModuleClient --> EncodingModuleInterface : depends on abstraction
+
+@enduml

@@ -1,0 +1,15 @@
+@startuml name old_approach
+!theme blueprint
+
+class EncodingModule {
+    +encode(data: String)
+}
+
+class EncodingModuleClient {
+    -encodingModule: EncodingModule
+    +process(data: String)
+}
+
+EncodingModuleClient --> EncodingModule : direct dependency
+
+@enduml
