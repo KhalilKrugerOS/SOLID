@@ -1,0 +1,22 @@
+@startuml name lsp_refactored
+interface Shape {
+    + getArea(): int
+}
+
+class Rectangle {
+    - int width
+    - int height
+    + getArea(): int
+    + setWidth(int width)
+    + setHeight(int height)
+}
+
+class Square {
+    - int side
+    + getArea(): int
+    + setSide(int side)
+}
+
+Shape <|.. Rectangle
+Shape <|.. Square
+@enduml

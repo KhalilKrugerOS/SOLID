@@ -1,0 +1,23 @@
+@startuml name lsp_solution
+!theme blueprint
+interface IDuck {
+    + swim (): void
+    + quack (): void
+}
+
+class Duck {
+    - boolean on
+    + turnOn (): void
+    + swim (): void
+    + quack (): void
+}
+
+class ElectornicDuck {
+    + swim (): void
+    + quack (): void
+}
+
+
+IDuck <|.. ElectronicDuck
+IDuck <|.. Duck
+@enduml
