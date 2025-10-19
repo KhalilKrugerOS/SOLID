@@ -3,6 +3,7 @@ package com.directi.training.ocp.example;
 import java.util.List;
 
 public class AreaCalculator
+
 {
     public void calculateArea(List<Shape> shapes)
     {
